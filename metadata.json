@@ -1,0 +1,6 @@
+{
+  "name": "Grimório Index — Buscador de PDFs Esotéricos",
+  "description": "Buscador e catalogador de livros reais em PDF de domínio público e acesso aberto sobre magia, ocultismo, alquimia e tradições correlatas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
